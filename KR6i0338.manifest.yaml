@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6i0338/v1
+canonical_location: https://kanripo.org/bkk/KR6i0338/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞伽經疏
+  identifiers:
+    alt_id:
+    - X17n0322
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X17/X17n0322.xml
+    old_id: X17n0322
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0338_000.yaml, hash: 'sha256:d0e18dd2c3a0745fa30477c778d8568e1630d01216a6df1fd495ad9d0ff79dda'}
+  - {seq: 1, filename: KR6i0338_001.yaml, hash: 'sha256:dddfc9767e804cbeab6f7f16b11414316d4627d51f48ca5a334bfc53c1ced1f1'}
+  - {seq: 2, filename: KR6i0338_002.yaml, hash: 'sha256:c022abb0e1b1644ef66d49954ba6c5a086d9d38dd970705fbd7cab900fb9184c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0338_001.markers.yaml, hash: 'sha256:b901bdfc65f24aadfbe8c12cdf240eb80df0cdd88c2d27b77dd2802c7f57b087'}
+  - {seq: 2, role: markers, filename: assets/KR6i0338_002.markers.yaml, hash: 'sha256:1a9fcfe12f3330f0f8acb0e191b006f5d9f8f5287653d03d83ff1145100520f4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0338_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 818
+  label: 楞伽阿䟦多羅寶經疏卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0338_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 18471
+  label: 楞伽阿䟦多羅寶經疏卷中
+  type: juan
+  level: 1
+hash: sha256:8529fed17feba89ad23f4a318472d043332538b49487071ce99c28470023a352
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
