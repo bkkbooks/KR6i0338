@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0338/v1
 canonical_location: https://kanripo.org/bkk/KR6i0338/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 楞伽經疏
   identifiers:
@@ -22,12 +22,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0338_000.yaml, hash: 'sha256:d0e18dd2c3a0745fa30477c778d8568e1630d01216a6df1fd495ad9d0ff79dda'}
-  - {seq: 1, filename: KR6i0338_001.yaml, hash: 'sha256:5d70accf2842d7bae4c1c59680a7623bc237d9013b6ecb75e56388b332b5790c'}
-  - {seq: 2, filename: KR6i0338_002.yaml, hash: 'sha256:4ebee13521c0a69a85a254b1ddcbd914edd03ef7359dc1e2b5e3db0f8b13886f'}
+  - {seq: 1, filename: KR6i0338_001.yaml, hash: 'sha256:1762028db096e49e6a7e3f69dc109e4bfb03127a8d7c0a8f09ac2d50288a337d'}
+  - {seq: 2, filename: KR6i0338_002.yaml, hash: 'sha256:cafc79a4a358982d4d66a2e3c7f84df1a0bf211829c8479423182ea2b76d912d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0338_000.markers.yaml, hash: 'sha256:7163fab19c2c0cc099a1666f2e1a4280ba1d6367bbdd038bf48f825f51686d18'}
-  - {seq: 1, role: markers, filename: assets/KR6i0338_001.markers.yaml, hash: 'sha256:92e68fd7db37d6fc241cd8cb6ced4a35034c480d5519bcb42d78ad37726d7782'}
-  - {seq: 2, role: markers, filename: assets/KR6i0338_002.markers.yaml, hash: 'sha256:52c3f6ea5ea016110168f011cf4e8c3ad75c7e3636a7d3a11303755ec4b6f68c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0338_001.markers.yaml, hash: 'sha256:b47e5a0e1bb6ddec73ca496faffdb69f5487cfa05610ea087c7730193ddb746c'}
+  - {seq: 2, role: markers, filename: assets/KR6i0338_002.markers.yaml, hash: 'sha256:2239a23f0945c8aad7d54dcf0e563beca6324001f0f1b26c86f0eb2af42f66b1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 楞伽阿䟦多羅寶經疏卷中
   type: juan
   level: 1
-hash: sha256:77de1c40d23c82e7e18ad5ae212295d88c37e0844a0054ac2374d6800d2bd336
+hash: sha256:9481085e68d2841957ba7d2ca990e9b01f06bfd3531db46a6f3aff7d0935115d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
